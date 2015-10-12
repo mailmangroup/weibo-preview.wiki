@@ -14,7 +14,7 @@ Run uglify to create `dist/weibo-preview.min.js`
 
 Run minifyCSS to create `dist/preview.css`
 
-Commit changes
+Commit changes and sync changes
 
 Create new version tag `git tag -a v1.0.x -m 'Reason for new version'`
 
